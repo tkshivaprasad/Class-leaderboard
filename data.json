@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T15:30+00:00",
+ "updated": "2026-12-04T03:17+00:00",
  "days": 30,
- "window_start": "2026-11-04",
+ "window_start": "2026-11-05",
  "class_repo": "class-programs",
  "scoring": {
   "commit": 1,
@@ -551,7 +551,7 @@
    ]
   },
   {
-   "name": "prathvi",
+   "name": "Prathvi",
    "github": "prathvikulal-18",
    "repo": "prathvikulal-18/class-programs",
    "status": "ok",
@@ -591,8 +591,8 @@
     0,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ]
   },
   {
